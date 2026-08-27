@@ -43,7 +43,7 @@ fun valTabuada (){
 
     while (i <= 10){
         val resultado = numero * i
-        println("O resultado de $numero * $i é $resultado")
+        println("O resultado de $numero x $i é $resultado")
         i++
     }
 }
@@ -101,8 +101,7 @@ fun calcularMedia(){
     println(media)
 }
 
-fun converterTemperatura(){
-    val celcius:Float = 34.5f
+fun converterTemperatura(celcius:Float){
     val formulaFahrenheit = (celcius * 9/5) + 32
     println(formulaFahrenheit)
 }

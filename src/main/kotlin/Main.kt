@@ -1,5 +1,6 @@
+import AulasTeoricas.reduce
 import Exercicios.iniciarExercicios
 
 fun main() {
-    iniciarExercicios()
+    reduce()
 }
