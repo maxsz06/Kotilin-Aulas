@@ -1,8 +1,6 @@
 
-import AulasTeoricas.reduce
-import Exercicios.contagem
-import Exercicios.iniciarExercicios
+import Exercicios.`27`.`08-Exercicios02`.*
 
 fun main() {
-contagem()
+ acrecimoGerente()
 }
